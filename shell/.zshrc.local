@@ -62,9 +62,10 @@ if [[ $OSTYPE == darwin* ]]; then
         unset HOMEBREW_BREW_GIT_REMOTE
         unset HOMEBREW_BOTTLE_DOMAIN
         unset HOMEBREW_API_DOMAIN
+        git -C "$(brew --repo)" remote set-url origin https://github.com/Homebrew/brew
     }
 
-    # Use mirror by default
+    # Use mirror
     set_homebrew_mirror
 fi
 
