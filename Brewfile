@@ -1,6 +1,5 @@
 # Taps
 tap "d12frosted/emacs-plus"
-tap "tinypkg/tap"
 
 # Utilities
 brew "bat"
@@ -44,11 +43,21 @@ brew "yaml-language-server"
 
 # Misc
 # brew "neovim"
-brew snout                      # rime-wanxiang-updater
+
+tap "tinypkg/tap", trusted: true
+brew "snout"                    # rime-wanxiang-updater
 
 # Casks
-# cask "brewui"
-cask "caskhub"                  # brewui, wailbrew, applite
+if MacOS.version >= :tahoe       # 26
+  cask "brewui"
+else
+  cask "caskhub"                # wailbrew, applite
+end
+
+cask "hiddenbar" unless MacOS.version >= :golden_gate # 27
+
+tap "d12frosted/emacs-plus", trusted: true
+cask "emacs-plus-app"
 
 # cask "font-caskaydia-cove-nerd-font"
 cask "font-fira-code-nerd-font"
@@ -59,22 +68,18 @@ cask "font-sf-mono"
 cask "font-symbols-only-nerd-font"
 
 cask "crisp"                    # better-display
-cask "emacs-plus-app"
 # cask "fliqlo"                   # screensaver
 cask "foobar2000"
-# cask "hiddenbar"
+
 # cask "karabiner-elements"
 cask "keycastr"
 cask "licecap"
 # cask "maccy"
 # cask "macgesture"
 cask "maczip"
-# cask "mos"
-# cask "musiver"
+cask "mos"
 # cask "paper"                    # wallpaper
 cask "tinycast"                 # raycast
 cask "squirrel-app"
 # cask "upscayl"
-# cask "windows-app"
 cask "youdaodict"
-# cask "youdaonote"
