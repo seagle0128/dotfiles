@@ -47,6 +47,7 @@ brew "yaml-language-server"
 brew snout                      # rime-wanxiang-updater
 
 # Casks
+# cask "brewui"
 cask "caskhub"                  # brewui, wailbrew, applite
 
 # cask "font-caskaydia-cove-nerd-font"
@@ -59,7 +60,7 @@ cask "font-symbols-only-nerd-font"
 
 cask "crisp"                    # better-display
 cask "emacs-plus-app"
-cask "fliqlo"                   # screensaver
+# cask "fliqlo"                   # screensaver
 cask "foobar2000"
 # cask "hiddenbar"
 # cask "karabiner-elements"
