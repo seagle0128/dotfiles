@@ -1,6 +1,3 @@
-# Taps
-tap "d12frosted/emacs-plus"
-
 # Utilities
 brew "bat"
 brew "bottom"
@@ -49,7 +46,7 @@ brew "snout"                    # rime-wanxiang-updater
 
 # Casks
 if MacOS.version >= :tahoe       # 26
-  cask "brewui"
+  cask "homebrew-app"
 else
   cask "caskhub"                # wailbrew, applite
 end
