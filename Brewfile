@@ -47,6 +47,8 @@ brew "yaml-language-server"
 brew snout                      # rime-wanxiang-updater
 
 # Casks
+cask "caskhub"                  # brewui, wailbrew, applite
+
 # cask "font-caskaydia-cove-nerd-font"
 cask "font-fira-code-nerd-font"
 # cask "font-hack-nerd-font"
@@ -59,8 +61,8 @@ cask "crisp"                    # better-display
 cask "emacs-plus-app"
 cask "fliqlo"                   # screensaver
 cask "foobar2000"
-cask "hiddenbar"
-cask "karabiner-elements"
+# cask "hiddenbar"
+# cask "karabiner-elements"
 cask "keycastr"
 cask "licecap"
 # cask "maccy"
@@ -69,9 +71,9 @@ cask "maczip"
 # cask "mos"
 # cask "musiver"
 # cask "paper"                    # wallpaper
-cask "raycast"
+cask "tinycast"                 # raycast
 cask "squirrel-app"
-cask "upscayl"
+# cask "upscayl"
 # cask "windows-app"
 cask "youdaodict"
 # cask "youdaonote"
