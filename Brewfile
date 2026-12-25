@@ -40,9 +40,7 @@ brew "yaml-language-server"
 
 # Misc
 # brew "neovim"
-
-tap "tinypkg/tap", trusted: true
-brew "snout"                    # rime-wanxiang-updater
+brew "tinypkg/tap/snout"        # rime-wanxiang-updater
 
 # Casks
 if MacOS.version >= :tahoe       # 26
